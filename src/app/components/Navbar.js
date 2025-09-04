@@ -1,4 +1,5 @@
 import { Home, Menu } from "lucide-react";
+import LinkButton from "./LinkButton";
 export default function Navbar() {
   return (
     <div className="navbar bg-white/90 px-4 py-2 shadow-md fixed top-0 left-0 right-0 z-50 backdrop-blur-md items-center">
@@ -12,11 +13,13 @@ export default function Navbar() {
         <button className="btn btn-square btn-ghost lg:hidden">
           <Menu className="w-6 h-8" />
         </button>
-        <div className="lg:flex gap-2 justify-items-center">
-          <a className="btn border-2 ">Home</a>
-          <a href="/about" className="btn hover:scale-150">About</a>
-          <a className="btn ">Contact</a>
-          <a className="btn">Projekt</a>
+        <div className="lg:flex gap-2 items-center hidden">
+          <LinkButton linkReference="/">
+            <Home className="w-6 h-6 inline-block" />
+          </LinkButton>
+          <LinkButton linkReference="/about">About</LinkButton>
+          <LinkButton linkReference="/projects">Projects</LinkButton>
+          <LinkButton linkReference="/contact">Contact</LinkButton>
         </div>
       </div>
     </div>
