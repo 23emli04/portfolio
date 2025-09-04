@@ -1,0 +1,15 @@
+.navbar-custom {
+  background: linear-gradient(90deg, #4f46e5 0%, #06b6d4 100%);
+  color: whitesmoke;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-custom .btn-ghost {
+  color: #fff;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.navbar-custom .btn-ghost:hover {
+  background: rgb(255, 255, 255);
+}
